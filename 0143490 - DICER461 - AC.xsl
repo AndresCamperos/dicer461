@@ -76,19 +76,19 @@
 	<xsl:attribute-set name="BordeL">
 		<xsl:attribute name="border-left-style">solid</xsl:attribute>
 		<xsl:attribute name="border-left-width">2</xsl:attribute>
-		<xsl:attribute name="border-left-color">#241B36</xsl:attribute>
+		<xsl:attribute name="border-left-color">#F89D2F</xsl:attribute>
 	</xsl:attribute-set>
     <!-- Estilo de borde: TOP -->
 	<xsl:attribute-set name="BordeT">
 		<xsl:attribute name="border-top-style">solid</xsl:attribute>
 		<xsl:attribute name="border-top-width">1.5</xsl:attribute>
-		<xsl:attribute name="border-top-color">#241B36</xsl:attribute>
+		<xsl:attribute name="border-top-color">#F89D2F</xsl:attribute>
 	</xsl:attribute-set>
      <!-- Estilo de borde: BOTTOM -->
 	<xsl:attribute-set name="BordeB">
 		<xsl:attribute name="border-bottom-style">solid</xsl:attribute>
 		<xsl:attribute name="border-bottom-width">1.5</xsl:attribute>
-		<xsl:attribute name="border-bottom-color">#241B36</xsl:attribute>
+		<xsl:attribute name="border-bottom-color">#F89D2F</xsl:attribute>
 	</xsl:attribute-set>
 	<xsl:attribute-set name="Texto01">
 		<xsl:attribute name="font-size">9pt</xsl:attribute>
@@ -261,7 +261,7 @@
 										margin-bottom="0cm" 
 										margin-left="2mm" 
 										margin-right="2mm" >
-					<fo:region-body margin-top="8.2cm" 
+					<fo:region-body margin-top="8.4cm" 
 									margin-bottom="2.6cm" 
 									background-image="url('data:image/png;base64,{$MarcaAguaPersonalizada}')"
               						background-repeat="no-repeat"
@@ -301,7 +301,7 @@
 								<fo:table-row > 
 									<fo:table-cell height="4.5cm" padding-left="" xsl:use-attribute-sets="" padding-top="" display-align="center">
 										<fo:block text-align="center"> 
-											<fo:external-graphic content-width="46%" 
+											<fo:external-graphic content-width="12%" 
 											height="3.5cm" 
 											scaling="uniform" 
 											src="url('data:image/png;base64,{$LogoBase64Image}')"/>
@@ -314,56 +314,56 @@
 												<fo:table-body>
                                                     <fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="Titulo01" padding-top="2mm">
-															<fo:block text-align="left" color="">
-																NIKKOSOFT CONSULTORES, C.A
+															<fo:block text-align="center" color="">
+																DICER 461, C.A.
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
                                                      <fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="TextoN01" padding-top="0mm">
-															<fo:block text-align="left" color="" font-size="10pt">
+															<fo:block text-align="center" color="" font-size="10pt">
 																R.I.F.: <xsl:value-of select="substring($EmisorRif, 1, string-length($EmisorRif) - 1)" />-<xsl:value-of select="substring($EmisorRif, string-length($EmisorRif), 1)" />
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
 													<fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="TextoN01" padding-top="0mm">
-															<fo:block text-align="left" color="">
-																Dirección Fiscal:&#160;<fo:inline xsl:use-attribute-sets="Texto01">AV PRINCIPAL DE MACARACUAY EDIF</fo:inline>
+															<fo:block text-align="center" color="">
+																Dirección Fiscal:&#160;<fo:inline xsl:use-attribute-sets="Texto01">AV SANTIAGO DE CHILE QTA SAN</fo:inline>
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
 													<fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="Texto01">
-															<fo:block text-align="left" color="">
-																MULTICENTRO MACARACUAY PISO 8 OF 08 URB MACARACUAY
+															<fo:block text-align="center" color="">
+																FRANCISCO NRO O APLICA URB LOS CAOBOS
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
                                                     <fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="Texto01" padding-top="0mm">
-															<fo:block text-align="left" color="">
-																CARACAS (PETARE) MIRANDA ZONA POSTAL 1071
+															<fo:block text-align="center" color="">
+																CARACAS DISTRITO CAPITAL ZONA POSTAL 1050
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
                                                     <fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="TextoN01" padding-top="0mm">
-															<fo:block text-align="left" color="">
-																N° de Teléfono:&#160;<fo:inline xsl:use-attribute-sets="Texto01">(0212) 256 1536/1811 - (0414) 186 0437</fo:inline>
+															<fo:block text-align="center" color="">
+																N° Telf.: &#160;<fo:inline xsl:use-attribute-sets="Texto01">(0212) 793.06.56</fo:inline>
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
                                                     <fo:table-row>
 														<fo:table-cell xsl:use-attribute-sets="TextoN01" padding-top="0mm">
-															<fo:block text-align="left" color="">
-																E-mail:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="$EmisorCorreo"/></fo:inline>
+															<fo:block text-align="center" color="">
+																e-mail:&#160;<fo:inline xsl:use-attribute-sets="Texto01">ventas@dicer.com.ve /</fo:inline>  web: <fo:inline xsl:use-attribute-sets="Texto01">www.dicer.com.ve</fo:inline>
 															</fo:block>
 														</fo:table-cell>
 													</fo:table-row>
                                                     <fo:table-row>   
                                                         <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-top="1mm" display-align="left" padding-bottom="">
-                                                            <fo:block text-align="left" color="">
+                                                            <fo:block text-align="center" color="">
                                                                 Código de Operación:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="$CodigoOperacion"/></fo:inline>
                                                             </fo:block>      
                                                         </fo:table-cell>    
@@ -381,7 +381,7 @@
                                                     <fo:table-row>
                                                         <!-- Título principal -->
                                                         <fo:table-cell xsl:use-attribute-sets="TextoN01" >
-                                                            <fo:block color="" font-size="12pt">
+                                                            <fo:block color="#F89D2F" font-size="12pt">
                                                                 <xsl:choose>
                                                                     <xsl:when test="$TipoDocumento = 1">FACTURA</xsl:when>
                                                                     <xsl:when test="$TipoDocumento = 2">NOTA DE CRÉDITO</xsl:when>
@@ -450,13 +450,13 @@
                                         </fo:block>
                                     </fo:table-cell>
 								</fo:table-row>
-                                <!-- <fo:table-row>
-                                    <fo:table-cell number-columns-spanned="3" background-color="#018695" height="1mm">
+                                <fo:table-row>
+                                    <fo:table-cell number-columns-spanned="3" background-color="#F89D2F" height="1">
                                         <fo:block>
 
                                         </fo:block>
                                     </fo:table-cell>
-                                </fo:table-row> -->
+                                </fo:table-row>
                                     <fo:table-row>
                                         <fo:table-cell number-columns-spanned="2" padding-top="4mm">
                                             <fo:block-container overflow="hidden" height="2.5cm">
@@ -467,7 +467,7 @@
                                                             <fo:table-row>
                                                                 <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="">
                                                                     <fo:block text-align="justify">
-                                                                        Nombre o Razón Social:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//Comprador/RazonSocial"/></fo:inline>
+                                                                        Razón Social:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//Comprador/RazonSocial"/></fo:inline>
                                                                     </fo:block>
                                                                 </fo:table-cell>
                                                             </fo:table-row>
@@ -503,6 +503,13 @@
                                                                 </fo:table-cell>
                                                             </fo:table-row>
                                                             <fo:table-row>
+                                                                <fo:table-cell height="" xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="" padding-right="">
+                                                                    <fo:block text-align="justify">
+                                                                        Orden de Compra:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//InfoAdicional/Info[Campo='OrdenCompra']/Valor"/></fo:inline>
+                                                                    </fo:block>
+                                                                </fo:table-cell>
+                                                            </fo:table-row>
+                                                            <!-- <fo:table-row>
                                                                 <fo:table-cell>
                                                                     <fo:block>
                                                                          <fo:table table-layout="fixed" width="100%">
@@ -525,10 +532,11 @@
                                                                         </fo:table>
                                                                     </fo:block>
                                                                 </fo:table-cell>
-                                                            </fo:table-row>
-                                                            <fo:table-row>
-                                                                <fo:table-cell>
+                                                            </fo:table-row> -->
+                                                            <!-- <fo:table-row>
+                                                                <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="" padding-right="">
                                                                     <fo:block>
+                                                                        Orden de Compra:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//InfoAdicional/Info[Campo='OrdenCompra']/Valor"/></fo:inline>
                                                                          <fo:table table-layout="fixed" width="100%">
                                                                             <fo:table-column column-width="50%"/>
                                                                             <fo:table-column column-width="50%"/>
@@ -541,7 +549,7 @@
                                                                                     </fo:table-cell>
                                                                                     <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="">
                                                                                         <fo:block text-align="justify">
-                                                                                            Orden de Compra:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//InfoAdicional/Info[Campo='OrdenCompra']/Valor"/></fo:inline>
+                                                                                            
                                                                                         </fo:block>
                                                                                     </fo:table-cell>
                                                                                 </fo:table-row>
@@ -549,7 +557,7 @@
                                                                         </fo:table>
                                                                     </fo:block>
                                                                 </fo:table-cell>
-                                                            </fo:table-row>
+                                                            </fo:table-row> -->
                                                         </fo:table-body>
                                                     </fo:table>	
                                                 </fo:block>
@@ -621,46 +629,45 @@
                                                                         <fo:block background-color="" border="" border-color="" margin-left="0mm" margin-right="0mm">
                                                                             <fo:table table-layout="fixed" width="100%">
                                                                                 <fo:table-column column-width="9%"/> 
-                                                                                <fo:table-column column-width="33%"/>  
                                                                                 <fo:table-column column-width="6%"/> 
-                                                                                <fo:table-column column-width="11%"/>
-                                                                                <fo:table-column column-width="11%"/>
-                                                                                <fo:table-column column-width="11%"/>
+                                                                                <fo:table-column column-width="41%"/>  
+                                                                                <fo:table-column column-width="12%"/>
+                                                                                <fo:table-column column-width="12%"/>
                                                                                 <fo:table-column column-width="8%"/>
-                                                                                <fo:table-column column-width="11%"/>
+                                                                                <fo:table-column column-width="12%"/>
                                                                                 <fo:table-body>
-                                                                                    <fo:table-row text-align="center" xsl:use-attribute-sets="TextoN02" background-color="#241B36">
+                                                                                    <fo:table-row text-align="center" xsl:use-attribute-sets="TextoN02 BordeT BordeB" background-color="">
                                                                                         <fo:table-cell display-align="center" height="8mm" xsl:use-attribute-sets="BordeRW" padding-left="0mm" >
-                                                                                            <fo:block color="#FFFFFF">
-                                                                                                Código
+                                                                                            <fo:block color="">
+                                                                                                CÓDIGO 
                                                                                             </fo:block>
                                                                                         </fo:table-cell>
-                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="BordeRW" >
-                                                                                            <fo:block color="#FFFFFF">
-                                                                                                Descripción
+                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="" >
+                                                                                            <fo:block color="">
+                                                                                                CANT. 
                                                                                             </fo:block>
                                                                                         </fo:table-cell>
-                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="BordeRW" >
-                                                                                            <fo:block color="#FFFFFF">
-                                                                                                Cant.
+                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="" >
+                                                                                            <fo:block color="">
+                                                                                                DESCRIPCIÓN 
                                                                                             </fo:block>
                                                                                         </fo:table-cell>
-                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="BordeRW" padding-right="1mm" padding-left="2mm" >
-                                                                                            <fo:block color="#FFFFFF">
+                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="" padding-right="1mm" padding-left="2mm" >
+                                                                                            <fo:block color="">
                                                                                                 <fo:table table-layout="fixed" width="100%">
                                                                                                     <fo:table-column column-width="100%"/>
                                                                                                     <fo:table-body>
                                                                                                         <fo:table-row>
                                                                                                             <fo:table-cell display-align="center" >
                                                                                                                 <fo:block text-align="center">
-                                                                                                                    Precio 
+                                                                                                                    PRECIO 
                                                                                                                 </fo:block>
                                                                                                             </fo:table-cell>
                                                                                                         </fo:table-row>
                                                                                                         <fo:table-row>
                                                                                                             <fo:table-cell display-align="center" >
                                                                                                                 <fo:block text-align="center">
-                                                                                                                    Unitario <xsl:value-of select="$MonedaBase"/>
+                                                                                                                    UNITARIO <xsl:value-of select="$MonedaBase"/>
                                                                                                                 </fo:block>
                                                                                                             </fo:table-cell>
                                                                                                         </fo:table-row>
@@ -668,8 +675,8 @@
                                                                                                 </fo:table>
                                                                                             </fo:block>
                                                                                         </fo:table-cell>
-                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="BordeRW" padding-right="1mm" padding-left="2mm" >
-                                                                                            <fo:block color="#FFFFFF">
+                                                                                        <!-- <fo:table-cell display-align="center" xsl:use-attribute-sets="" padding-right="1mm" padding-left="2mm" >
+                                                                                            <fo:block color="">
                                                                                                 <fo:table table-layout="fixed" width="100%">
                                                                                                     <fo:table-column column-width="100%"/>
                                                                                                     <fo:table-body>
@@ -690,38 +697,56 @@
                                                                                                     </fo:table-body>
                                                                                                 </fo:table>
                                                                                             </fo:block>
-                                                                                        </fo:table-cell>
-                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="BordeRW">
-                                                                                            <fo:block color="#FFFFFF">
+                                                                                        </fo:table-cell> -->
+                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="">
+                                                                                            <fo:block color="">
                                                                                                 <fo:table table-layout="fixed" width="100%">
                                                                                                     <fo:table-column column-width="100%"/>
                                                                                                     <fo:table-body>
                                                                                                         <fo:table-row>
                                                                                                             <fo:table-cell display-align="center" >
                                                                                                                 <fo:block text-align="center">
-                                                                                                                    Descuento
+                                                                                                                    DESCUENTO
                                                                                                                 </fo:block>
                                                                                                             </fo:table-cell>
                                                                                                         </fo:table-row>
-                                                                                                        <!-- <fo:table-row>
+                                                                                                        <fo:table-row>
                                                                                                             <fo:table-cell display-align="center" >
                                                                                                                 <fo:block text-align="center">
                                                                                                                     <xsl:value-of select="$MonedaBase"/>
                                                                                                                 </fo:block>
                                                                                                             </fo:table-cell>
-                                                                                                        </fo:table-row> -->
+                                                                                                        </fo:table-row>
                                                                                                     </fo:table-body>
                                                                                                 </fo:table>
                                                                                             </fo:block>
                                                                                         </fo:table-cell>
-                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="BordeRW" >
-                                                                                            <fo:block color="#FFFFFF">
-                                                                                                Alícuota I.V.A.
+                                                                                        <fo:table-cell display-align="center" xsl:use-attribute-sets="" >
+                                                                                            <fo:block color="">
+                                                                                                <fo:table table-layout="fixed" width="100%">
+                                                                                                    <fo:table-column column-width="100%"/>
+                                                                                                    <fo:table-body>
+                                                                                                        <fo:table-row>
+                                                                                                            <fo:table-cell display-align="center" >
+                                                                                                                <fo:block text-align="center">
+                                                                                                                    ALÍCUOTA 
+                                                                                                                </fo:block>
+                                                                                                            </fo:table-cell>
+                                                                                                        </fo:table-row>
+                                                                                                        <fo:table-row>
+                                                                                                            <fo:table-cell display-align="center" >
+                                                                                                                <fo:block text-align="center">
+                                                                                                                    I.V.A 
+                                                                                                                </fo:block>
+                                                                                                            </fo:table-cell>
+                                                                                                        </fo:table-row>
+                                                                                                    </fo:table-body>
+                                                                                                </fo:table>
                                                                                             </fo:block>
                                                                                         </fo:table-cell>
                                                                                         <fo:table-cell display-align="center" xsl:use-attribute-sets="" >
-                                                                                            <fo:block color="#FFFFFF">
-                                                                                                Total Items <xsl:value-of select="$MonedaBase"/>
+                                                                                            <fo:block color="">
+                                                                                                TOTAL <xsl:value-of select="$MonedaBase"/>
                                                                                                 <!-- <fo:table table-layout="fixed" width="100%">
                                                                                                     <fo:table-column column-width="100%"/>
                                                                                                     <fo:table-body>
@@ -813,7 +838,7 @@
 						                    <fo:table-column column-width="100%"/>
                                             <fo:table-body>
                                                 <fo:table-row>
-                                                    <fo:table-cell background-color="#241B36" height="1">
+                                                    <fo:table-cell background-color="#F89D2F" height="1">
                                                         <fo:block>
 
                                                         </fo:block>
@@ -886,13 +911,12 @@
                                                     <xsl:when test="$TipoDocumento !='04'">
                                                         <fo:table>
                                                             <fo:table-column column-width="9%"/> 
-                                                            <fo:table-column column-width="33%"/>  
                                                             <fo:table-column column-width="6%"/> 
-                                                            <fo:table-column column-width="11%"/>
-                                                            <fo:table-column column-width="11%"/>
-                                                            <fo:table-column column-width="11%"/>
+                                                            <fo:table-column column-width="41%"/>  
+                                                            <fo:table-column column-width="12%"/>
+                                                            <fo:table-column column-width="12%"/>
                                                             <fo:table-column column-width="8%"/>
-                                                            <fo:table-column column-width="11%"/>
+                                                            <fo:table-column column-width="12%"/>
                                                             <fo:table-body>
                                                                 <xsl:for-each select="//DetallesItems/Item">
                                                                     <fo:table-row text-align="center">
@@ -901,14 +925,14 @@
                                                                                 <xsl:value-of select="CodigoPLU"/>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" padding-left="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
-                                                                            <fo:block text-align="left">
-                                                                                <xsl:value-of select="Descripcion"/>
-                                                                            </fo:block>
-                                                                        </fo:table-cell>
                                                                         <fo:table-cell padding-top="0.75mm" xsl:use-attribute-sets="Texto083 " display-align="before" padding-left="0mm" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="center">
                                                                                 <xsl:value-of select="Cantidad"/>
+                                                                            </fo:block>
+                                                                        </fo:table-cell>
+                                                                        <fo:table-cell padding-top="0.75mm" padding-left="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                            <fo:block text-align="left">
+                                                                                <xsl:value-of select="Descripcion"/>
                                                                             </fo:block>
                                                                         </fo:table-cell>
                                                                         <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
@@ -920,7 +944,7 @@
                                                                                 </xsl:call-template>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <!-- <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="right">
                                                                                 <xsl:choose>
                                                                                     <xsl:when test="DescuentoMonto !='' and DescuentoMonto &gt; 0">
@@ -941,14 +965,14 @@
                                                                                     </xsl:otherwise>
                                                                                 </xsl:choose>
                                                                             </fo:block>
-                                                                        </fo:table-cell>
+                                                                        </fo:table-cell> -->
                                                                         <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="right">
-                                                                                <xsl:value-of select="DescripcionBonificacion"/>
-                                                                                <!-- <xsl:call-template name="IsZero">
-                                                                                    <xsl:with-param name="valor" select="DescripcionBonificacion"/>
+                                                                                <!-- <xsl:value-of select="DescuentoMonto"/> -->
+                                                                                <xsl:call-template name="IsZero">
+                                                                                    <xsl:with-param name="valor" select="DescuentoMonto"/>
                                                                                     <xsl:with-param name="decimales" select="2"/>
-                                                                                </xsl:call-template> -->
+                                                                                </xsl:call-template>
                                                                             </fo:block>
                                                                         </fo:table-cell>
                                                                         <fo:table-cell padding-top="0.75mm" padding-left="0mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
@@ -1082,7 +1106,7 @@
                                                                 </fo:table-body>
                                                             </fo:table>	
                                                         </xsl:if>
-                                                        <xsl:if test="//FormasPago">
+                                                        <!-- <xsl:if test="//FormasPago">
                                                             <fo:table table-layout="fixed" width="100%" >
                                                                 <fo:table-column column-width="80%"/>
                                                                 <fo:table-body>
@@ -1109,12 +1133,12 @@
                                                                                                 </fo:table-cell>
                                                                                             </fo:table-row>
                                                                                             <fo:table-row>
-                                                                                                <!-- <fo:table-cell>
+                                                                                                <fo:table-cell>
                                                                                                     <fo:block>
                                                                                                         Fecha: 
                                                                                                         <fo:inline xsl:use-attribute-sets="Texto075"><xsl:value-of select="Fecha"/></fo:inline>
                                                                                                     </fo:block>
-                                                                                                </fo:table-cell> -->
+                                                                                                </fo:table-cell>
                                                                                                 <fo:table-cell padding-left="1mm">
                                                                                                     <fo:block>
                                                                                                         Monto: 
@@ -1134,7 +1158,7 @@
                                                                                                     </fo:block>
                                                                                                 </fo:table-cell>
                                                                                             </fo:table-row>
-                                                                                            <!-- <xsl:choose>
+                                                                                            <xsl:choose>
                                                                                                 <xsl:when test="TipoCambio != ''">
                                                                                                     <fo:table-row>
                                                                                                         <fo:table-cell number-columns-spanned="" xsl:use-attribute-sets="" display-align="before">
@@ -1152,7 +1176,7 @@
                                                                                                 </xsl:when>
                                                                                                     <xsl:otherwise>
                                                                                                     </xsl:otherwise>   
-                                                                                            </xsl:choose> -->
+                                                                                            </xsl:choose>
                                                                                             <fo:table-row>
                                                                                                 <fo:table-cell number-columns-spanned="" xsl:use-attribute-sets="BordeB" display-align="before" padding-left="1mm">
                                                                                                     <fo:block>
@@ -1168,8 +1192,8 @@
                                                                     </xsl:for-each>
                                                                 </fo:table-body>
                                                             </fo:table>
-                                                        </xsl:if>
-                                                        <xsl:if test="//TotalesOtraMoneda !=''">
+                                                        </xsl:if> -->
+                                                        <!-- <xsl:if test="//TotalesOtraMoneda !=''">
                                                             <fo:table table-layout="fixed" width="100%" xsl:use-attribute-sets="TextoN075">
                                                             <fo:table-column column-width="100%"/>
                                                                 <fo:table-body>
@@ -1189,12 +1213,12 @@
                                                                     </fo:table-row>
                                                                 </fo:table-body>
                                                             </fo:table>	
-                                                        </xsl:if>
+                                                        </xsl:if> -->
                                                     </fo:block>
                                                 </fo:table-cell>
                                                 <fo:table-cell display-align="after" xsl:use-attribute-sets=""> <!-- SEGUNDA COLUMNA-->
                                                     <fo:block>
-                                                        <xsl:if test="//TotalesOtraMoneda !=''">
+                                                        <!-- <xsl:if test="//TotalesOtraMoneda !=''"> -->
                                                             <fo:table table-layout="fixed" width="100%" xsl:use-attribute-sets="">
                                                                 <fo:table-column column-width="100%"/>
                                                                 <fo:table-body>
@@ -1226,6 +1250,33 @@
                                                                                             <fo:table-column column-width="10%"/>
                                                                                             <fo:table-column column-width="40%"/>
                                                                                             <fo:table-body>
+                                                                                                 <fo:table-row>
+                                                                                                    <fo:table-cell number-columns-spanned="3">
+                                                                                                        <fo:block background-color=""
+                                                                                                                    margin-left="4mm" margin-right="4mm">
+                                                                                                            <fo:table table-layout="fixed" width="100%" xsl:use-attribute-sets="TextoN075">
+                                                                                                                <fo:table-column column-width="100%"/>
+                                                                                                                <fo:table-body>
+                                                                                                                    <fo:table-row>
+                                                                                                                        <fo:table-cell padding-top="2mm" padding-bottom="1mm" margin-left="0mm" margin-right="0mm">
+                                                                                                                            <fo:block text-align="center">
+                                                                                                                                Tasa B.C.V a la fecha de emisión: Bs.&#160;<fo:inline xsl:use-attribute-sets="TextoN075">
+                                                                                                                                        <xsl:call-template name="IsZero4Decimales">
+                                                                                                                                            <xsl:with-param name="valor"
+                                                                                                                                                select="//TotalesOtraMoneda/TipoCambio"/>
+                                                                                                                                            <xsl:with-param name="decimales"
+                                                                                                                                                            select="4"/>
+                                                                                                                                        </xsl:call-template>
+                                                                                                                                    </fo:inline>
+                                                                                                                            </fo:block>
+                                                                                                                        </fo:table-cell>
+                                                                                                                    </fo:table-row>
+                                                                                                                </fo:table-body>
+                                                                                                            </fo:table>	
+                                                                                                        </fo:block>
+                                                                                                    </fo:table-cell>
+                                                                                                </fo:table-row>
+                                                                                                
                                                                                                 <fo:table-row xsl:use-attribute-sets=" BordeT">
                                                                                                     <fo:table-cell xsl:use-attribute-sets="Texto01" padding-top="0.5mm" padding-left="2.5mm" display-align="center" padding-bottom="0.1mm">
                                                                                                         <fo:block text-align="left">
@@ -1631,14 +1682,14 @@
                                                                                                         </fo:block>
                                                                                                     </fo:table-cell>
                                                                                                 </fo:table-row>
-                                                                                                <fo:table-row xsl:use-attribute-sets="" background-color="#241B36">
+                                                                                                <fo:table-row xsl:use-attribute-sets="BordeB" background-color="">
                                                                                                     <fo:table-cell xsl:use-attribute-sets="TextoN01 " padding-top="1mm" padding-left="2.5mm" display-align="center" padding-bottom="1mm">
-                                                                                                        <fo:block text-align="left" color="#FFFFFF">
-                                                                                                                Total A Pagar
+                                                                                                        <fo:block text-align="left" color="">
+                                                                                                                Total a Pagar
                                                                                                         </fo:block>
                                                                                                     </fo:table-cell>
                                                                                                     <fo:table-cell xsl:use-attribute-sets="TextoN01 " padding-top="" padding-left="0mm" display-align="center" padding-bottom="0mm">
-                                                                                                        <fo:block text-align="center" color="#FFFFFF">
+                                                                                                        <fo:block text-align="center" color="">
                                                                                                             <xsl:choose>
                                                                                                                 <xsl:when test="$MonedaBase = 'USD'">
                                                                                                                     Bs.
@@ -1650,7 +1701,7 @@
                                                                                                         </fo:block>
                                                                                                     </fo:table-cell>
                                                                                                     <fo:table-cell xsl:use-attribute-sets="TextoN01" padding-right="2mm" padding-top="" display-align="center" padding-bottom="0mm">
-                                                                                                        <fo:block text-align="right" color="#FFFFFF">
+                                                                                                        <fo:block text-align="right" color="">
                                                                                                             <xsl:choose>
                                                                                                                 <xsl:when test="//*[local-name() = $TotalesIzquierda]/TotalAPagar != ''">
                                                                                                                     <xsl:call-template name="IsZero">
@@ -1676,7 +1727,7 @@
                                                                     </fo:table-row>
                                                                 </fo:table-body>
                                                             </fo:table>
-                                                        </xsl:if>
+                                                        <!-- </xsl:if> -->
                                                     </fo:block>
                                                 </fo:table-cell>
                                                 <fo:table-cell display-align="after" xsl:use-attribute-sets=""> <!-- TERCERA COLUMNA-->
@@ -2123,14 +2174,14 @@
                                                                                                     </fo:block>
                                                                                                 </fo:table-cell>
                                                                                             </fo:table-row>
-                                                                                            <fo:table-row xsl:use-attribute-sets="" background-color="#241B36">
+                                                                                            <fo:table-row xsl:use-attribute-sets="BordeB" background-color="">
                                                                                                 <fo:table-cell xsl:use-attribute-sets="TextoN01 " padding-top="1mm" padding-left="2.5mm" display-align="center" padding-bottom="1mm">
-                                                                                                    <fo:block text-align="left" color="#FFFFFF">
+                                                                                                    <fo:block text-align="left" color="">
                                                                                                             Total A Pagar
                                                                                                     </fo:block>
                                                                                                 </fo:table-cell>
                                                                                                 <fo:table-cell xsl:use-attribute-sets="TextoN01 " padding-top="" padding-left="0mm" display-align="center" padding-bottom="0mm">
-                                                                                                    <fo:block text-align="center" color="#FFFFFF">
+                                                                                                    <fo:block text-align="center" color="">
                                                                                                         <xsl:choose>
                                                                                                             <xsl:when test="$MonedaBase = 'USD'">
                                                                                                                 USD
@@ -2142,7 +2193,7 @@
                                                                                                     </fo:block>
                                                                                                 </fo:table-cell>
                                                                                                 <fo:table-cell xsl:use-attribute-sets="TextoN01" padding-right="4mm" padding-top="" display-align="center" padding-bottom="0mm">
-                                                                                                    <fo:block text-align="right" color="#FFFFFF">
+                                                                                                    <fo:block text-align="right" color="">
                                                                                                         <xsl:choose>
                                                                                                             <xsl:when test="//*[local-name() = $TotalesDerecha]/TotalAPagar != ''">
                                                                                                                 <xsl:call-template name="IsZero">
