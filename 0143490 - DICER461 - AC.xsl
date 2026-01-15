@@ -261,7 +261,7 @@
 										margin-bottom="0cm" 
 										margin-left="2mm" 
 										margin-right="2mm" >
-					<fo:region-body margin-top="8.4cm" 
+					<fo:region-body margin-top="7cm" 
 									margin-bottom="2.6cm" 
 									background-image="url('data:image/png;base64,{$MarcaAguaPersonalizada}')"
               						background-repeat="no-repeat"
@@ -299,7 +299,7 @@
                             <!-- <fo:table-column column-width="8%"/> -->
 							<fo:table-body>
 								<fo:table-row > 
-									<fo:table-cell height="4.5cm" padding-left="" xsl:use-attribute-sets="" padding-top="" display-align="center">
+									<fo:table-cell height="3.8cm" padding-left="" xsl:use-attribute-sets="" padding-top="" display-align="center">
 										<fo:block text-align="center"> 
 											<fo:external-graphic content-width="12%" 
 											height="3.5cm" 
@@ -458,8 +458,8 @@
                                     </fo:table-cell>
                                 </fo:table-row>
                                     <fo:table-row>
-                                        <fo:table-cell number-columns-spanned="2" padding-top="4mm">
-                                            <fo:block-container overflow="hidden" height="2.5cm">
+                                        <fo:table-cell number-columns-spanned="2" padding-top="1mm" display-align="center">
+                                            <fo:block-container overflow="hidden" height="2cm">
                                                 <fo:block>
                                                     <fo:table table-layout="fixed" width="100%" xsl:use-attribute-sets="">
                                                         <fo:table-column column-width="100%"/>
@@ -509,111 +509,57 @@
                                                                     </fo:block>
                                                                 </fo:table-cell>
                                                             </fo:table-row>
-                                                            <!-- <fo:table-row>
-                                                                <fo:table-cell>
-                                                                    <fo:block>
-                                                                         <fo:table table-layout="fixed" width="100%">
-                                                                            <fo:table-column column-width="50%"/>
-                                                                            <fo:table-column column-width="50%"/>
-                                                                            <fo:table-body>
-                                                                                <fo:table-row>
-                                                                                    <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="" padding-right="">
-                                                                                        <fo:block text-align="left">
-                                                                                            Vendedor:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//Vendedor/Nombre"/></fo:inline>
-                                                                                        </fo:block>
-                                                                                    </fo:table-cell>
-                                                                                    <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="">
-                                                                                        <fo:block text-align="justify">
-                                                                                            Días de Créditos:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//InfoAdicional/Info[Campo='DiasCredito']/Valor"/></fo:inline>
-                                                                                        </fo:block>
-                                                                                    </fo:table-cell>
-                                                                                </fo:table-row>
-                                                                            </fo:table-body>
-                                                                        </fo:table>
-                                                                    </fo:block>
-                                                                </fo:table-cell>
-                                                            </fo:table-row> -->
-                                                            <!-- <fo:table-row>
-                                                                <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="" padding-right="">
-                                                                    <fo:block>
-                                                                        Orden de Compra:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//InfoAdicional/Info[Campo='OrdenCompra']/Valor"/></fo:inline>
-                                                                         <fo:table table-layout="fixed" width="100%">
-                                                                            <fo:table-column column-width="50%"/>
-                                                                            <fo:table-column column-width="50%"/>
-                                                                            <fo:table-body>
-                                                                                <fo:table-row>
-                                                                                    <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="" padding-right="">
-                                                                                        <fo:block text-align="left">
-                                                                                            Condiciones de Pago:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//IdentificacionDocumento/TipoDePago"/></fo:inline>
-                                                                                        </fo:block>
-                                                                                    </fo:table-cell>
-                                                                                    <fo:table-cell  xsl:use-attribute-sets="TextoN01" padding-left="4mm" padding-top="">
-                                                                                        <fo:block text-align="justify">
-                                                                                            
-                                                                                        </fo:block>
-                                                                                    </fo:table-cell>
-                                                                                </fo:table-row>
-                                                                            </fo:table-body>
-                                                                        </fo:table>
-                                                                    </fo:block>
-                                                                </fo:table-cell>
-                                                            </fo:table-row> -->
                                                         </fo:table-body>
                                                     </fo:table>	
                                                 </fo:block>
                                             </fo:block-container>
                                         </fo:table-cell>
-                                        <fo:table-cell xsl:use-attribute-sets="">
-                                            <fo:block margin-left="0.5cm">
-                                                <xsl:choose>
-                                                    <xsl:when test="$TipoDocumento = '02' or $TipoDocumento = '03'">
-                                                        <fo:table table-layout="fixed" width="100%" xsl:use-attribute-sets="">
-                                                            <fo:table-column column-width="100%"/>
-                                                            <fo:table-body>
-                                                                <fo:table-row>
-                                                                    <fo:table-cell xsl:use-attribute-sets="TextoN01" padding-top="" padding-left="0mm" display-align="center" padding-bottom="0mm">
-                                                                        <fo:block text-align="left">
-                                                                            &#160;
-                                                                        </fo:block>
-                                                                    </fo:table-cell>
-                                                                </fo:table-row>
-                                                                <fo:table-row>
-                                                                    <fo:table-cell xsl:use-attribute-sets="TextoN01 BordeL" padding-top="1mm" padding-left="0mm" display-align="center" padding-bottom="0mm">
-                                                                        <fo:block text-align="left">
-                                                                            Aplica a factura:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="format-number(//IdentificacionDocumento/NumeroFacturaAfectada,'00000000')"/></fo:inline>
-                                                                        </fo:block>
-                                                                    </fo:table-cell>
-                                                                </fo:table-row>
-                                                                <fo:table-row>
-                                                                    <fo:table-cell xsl:use-attribute-sets="TextoN01 BordeL" padding-top="0mm" padding-left="0mm" display-align="center" padding-bottom="0mm">
-                                                                        <fo:block text-align="left">
-                                                                            Fecha:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="translate(//IdentificacionDocumento/FechaFacturaAfectada,'/','-')"/></fo:inline>
-                                                                        </fo:block>
-                                                                    </fo:table-cell>
-                                                                </fo:table-row>
-                                                                <fo:table-row>
-                                                                    <fo:table-cell xsl:use-attribute-sets="TextoN01 BordeL" padding-top="0mm" padding-left="0mm" display-align="center" padding-bottom="0mm">
-                                                                        <fo:block text-align="left">
-                                                                            Monto Bs.:<fo:inline xsl:use-attribute-sets="Texto01">
-                                                                            <xsl:call-template name="IsZero">
-                                                                                <xsl:with-param name="valor" select="//IdentificacionDocumento/MontoFacturaAfectada"/>
-                                                                                <xsl:with-param name="decimales" select="2"/>
-                                                                            </xsl:call-template></fo:inline>
-                                                                        </fo:block>
-                                                                    </fo:table-cell>
-                                                                </fo:table-row>
-                                                                <fo:table-row>
-                                                                    <fo:table-cell height="0.7cm" xsl:use-attribute-sets="TextoN01 BordeL" padding-top="0mm" padding-left="0mm" display-align="before" padding-bottom="0.5mm" padding-right="5mm">
-                                                                        <fo:block text-align="justify">
-                                                                            Motivo:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//IdentificacionDocumento/ComentarioFacturaAfectada"/></fo:inline>
-                                                                        </fo:block>
-                                                                    </fo:table-cell>
-                                                                </fo:table-row>
-                                                            </fo:table-body>
-                                                        </fo:table>
-                                                    </xsl:when>
-                                                </xsl:choose>
-                                            </fo:block>
+                                        <fo:table-cell xsl:use-attribute-sets="" display-align="before">
+                                            <fo:block-container overflow="hidden" height="2cm">
+                                                <fo:block margin-left="0.5cm">
+                                                    <xsl:choose>
+                                                        <xsl:when test="$TipoDocumento = '02' or $TipoDocumento = '03'">
+                                                            <fo:table table-layout="fixed" width="100%" xsl:use-attribute-sets="">
+                                                                <fo:table-column column-width="100%"/>
+                                                                <fo:table-body>
+                                                                    <fo:table-row>
+                                                                        <fo:table-cell xsl:use-attribute-sets="TextoN01 BordeL" padding-top="1mm" padding-left="0mm" display-align="center" padding-bottom="0mm">
+                                                                            <fo:block text-align="left">
+                                                                                Aplica a factura:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="format-number(//IdentificacionDocumento/NumeroFacturaAfectada,'00000000')"/></fo:inline>
+                                                                            </fo:block>
+                                                                        </fo:table-cell>
+                                                                    </fo:table-row>
+                                                                    <fo:table-row>
+                                                                        <fo:table-cell xsl:use-attribute-sets="TextoN01 BordeL" padding-top="" padding-left="0mm" display-align="center" padding-bottom="0mm">
+                                                                            <fo:block text-align="left">
+                                                                                Fecha:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="translate(//IdentificacionDocumento/FechaFacturaAfectada,'/','-')"/></fo:inline>
+                                                                            </fo:block>
+                                                                        </fo:table-cell>
+                                                                    </fo:table-row>
+                                                                    <fo:table-row>
+                                                                        <fo:table-cell xsl:use-attribute-sets="TextoN01 BordeL" padding-top="" padding-left="0mm" display-align="center" padding-bottom="0mm">
+                                                                            <fo:block text-align="left">
+                                                                                Monto Bs.:<fo:inline xsl:use-attribute-sets="Texto01">
+                                                                                <xsl:call-template name="IsZero">
+                                                                                    <xsl:with-param name="valor" select="//IdentificacionDocumento/MontoFacturaAfectada"/>
+                                                                                    <xsl:with-param name="decimales" select="2"/>
+                                                                                </xsl:call-template></fo:inline>
+                                                                            </fo:block>
+                                                                        </fo:table-cell>
+                                                                    </fo:table-row>
+                                                                    <fo:table-row>
+                                                                        <fo:table-cell height="0.7cm" xsl:use-attribute-sets="TextoN01 BordeL" padding-top="" padding-left="0mm" display-align="before" padding-bottom="0.5mm" padding-right="5mm">
+                                                                            <fo:block text-align="justify">
+                                                                                Motivo:&#160;<fo:inline xsl:use-attribute-sets="Texto01"><xsl:value-of select="//IdentificacionDocumento/ComentarioFacturaAfectada"/></fo:inline>
+                                                                            </fo:block>
+                                                                        </fo:table-cell>
+                                                                    </fo:table-row>
+                                                                </fo:table-body>
+                                                            </fo:table>
+                                                        </xsl:when>
+                                                    </xsl:choose>
+                                                </fo:block>
+                                            </fo:block-container>
                                         </fo:table-cell>
                                     </fo:table-row>
                                     <fo:table-row>
@@ -920,22 +866,22 @@
                                                             <fo:table-body>
                                                                 <xsl:for-each select="//DetallesItems/Item">
                                                                     <fo:table-row text-align="center">
-                                                                        <fo:table-cell padding-top="0.75mm" xsl:use-attribute-sets="Texto083 " display-align="before" padding-left="0mm" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" xsl:use-attribute-sets="Texto083 " display-align="before" padding-left="0mm" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="center">
                                                                                 <xsl:value-of select="CodigoPLU"/>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" xsl:use-attribute-sets="Texto083 " display-align="before" padding-left="0mm" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" xsl:use-attribute-sets="Texto083 " display-align="before" padding-left="0mm" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="center">
                                                                                 <xsl:value-of select="Cantidad"/>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" padding-left="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" padding-left="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="left">
                                                                                 <xsl:value-of select="Descripcion"/>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="right">
                                                                                 
                                                                                 <xsl:call-template name="IsZero">
@@ -944,7 +890,7 @@
                                                                                 </xsl:call-template>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <!-- <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <!-- <fo:table-cell padding-top="" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="right">
                                                                                 <xsl:choose>
                                                                                     <xsl:when test="DescuentoMonto !='' and DescuentoMonto &gt; 0">
@@ -966,7 +912,7 @@
                                                                                 </xsl:choose>
                                                                             </fo:block>
                                                                         </fo:table-cell> -->
-                                                                        <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="right">
                                                                                 <!-- <xsl:value-of select="DescuentoMonto"/> -->
                                                                                 <xsl:call-template name="IsZero">
@@ -975,7 +921,7 @@
                                                                                 </xsl:call-template>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" padding-left="0mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" padding-left="0mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="center">
                                                                                 <xsl:choose>
                                                                                     <xsl:when test="CodigoImpuesto ='E'">
@@ -987,7 +933,7 @@
                                                                                 </xsl:choose>
                                                                             </fo:block>
                                                                         </fo:table-cell>
-                                                                        <fo:table-cell padding-top="0.75mm" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
+                                                                        <fo:table-cell padding-top="" padding-right="1mm" xsl:use-attribute-sets="Texto083 " display-align="before" margin-left="0mm" margin-right="0mm">
                                                                             <fo:block text-align="right">
                                                                                 <xsl:call-template name="IsZero">
                                                                                     <xsl:with-param name="valor" select="PrecioItem"/>
